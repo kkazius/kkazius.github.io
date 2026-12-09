@@ -123,10 +123,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-1) var(--space-3); padding: var(--space-2); border-bottom: 3px double var(--line); }
 .masthead p { color: var(--accent); font: .78rem/1.5 var(--mono); letter-spacing: .08em; }
 .masthead-details { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-2); }
-.masthead-link { display: inline-block; padding: .25rem .65rem; background: var(--band); border: 1px solid var(--line); font-size: .9rem; }
-.masthead-link:hover { background: var(--band-active); }
-.cv-item { margin-top: var(--space-1); }
-#cv h4 { margin: var(--space-1) 0 0; font-weight: 700; }
+.masthead-link { display: inline-block; padding: .25rem 0; font-size: .9rem; }
+.cv-list { margin: var(--space-1) 0 var(--space-2); padding-inline-start: var(--space-3); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .wordmark { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--display-weight) 2rem/1 var(--display); color: var(--ink); text-decoration: none; }
 .wordmark img { width: 3rem; height: auto; display: block; border: 1px solid var(--line); }
 nav { background: var(--band); border-top: 1px solid var(--line); }
@@ -147,11 +146,15 @@ h1 { margin-block: var(--space-2); font: var(--display-weight) var(--title-size)
 .intro-detail { margin-top: var(--space-2); max-width: 52ch; color: var(--muted); }
 .butterfly-plate img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .sidebar { grid-column: 2; grid-row: 1 / span 3; align-self: start; display: grid; gap: var(--space-2); }
-.interests, .calendar-panel { background: var(--paper); border: 1px solid var(--frame); padding: var(--space-1); }
+.interests, .calendar-panel, .social-panel { background: var(--paper); border: 1px solid var(--frame); padding: var(--space-1); }
 .interests h2 { margin-top: var(--space-1); padding: .4rem var(--space-1); background: var(--band); border: 1px solid var(--line); }
 .interests ul { margin: var(--space-1) 0; padding-inline: var(--space-3) var(--space-1); font-size: 1rem; }
 
-.calendar-panel h2 { padding: .4rem var(--space-1); background: var(--band); border: 1px solid var(--line); }
+.calendar-panel h2, .social-panel h2 { padding: .4rem var(--space-1); background: var(--band); border: 1px solid var(--line); }
+.social-links { display: flex; flex-wrap: wrap; gap: var(--space-1); list-style: none; margin: var(--space-1) 0 0; padding: 0; }
+.social-links a { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 3.5rem; min-height: 2.75rem; gap: .2rem; padding: .25rem; font-size: .8rem; }
+.social-links a:hover { background: var(--band); }
+.social-links svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
 .calendar-controls { display: grid; grid-template-columns: 2rem 1fr 2rem; align-items: center; gap: .25rem; margin-block: var(--space-1); text-align: center; }
 .calendar-controls p { font: 700 .86rem/1.4 var(--mono); }
 .calendar-controls button { border: 1px solid var(--line); background: var(--band); color: var(--accent); font: 1.25rem/1 var(--sans); min-height: 2rem; cursor: pointer; }
