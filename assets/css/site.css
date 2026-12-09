@@ -89,7 +89,8 @@
   --space-4: 2.25rem;
   --space-5: clamp(1.65rem, 3vw, 3rem);
   --body-size: 1.125rem;
-  --title-size: clamp(2rem, 3.6vw, 2.75rem);
+  --title-size: clamp(2.25rem, 4vw, 3rem);
+  --wordmark-size: clamp(1.75rem, 2.2vw, 2rem);
   --section-title-size: clamp(1.45rem, 2.1vw, 1.8rem);
   --entry-title-size: clamp(1.2rem, 1.65vw, 1.45rem);
   --lede-size: clamp(1.25rem, 1.9vw, 1.5rem);
@@ -129,7 +130,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .masthead-link { display: inline-block; padding: .25rem 0; font-size: .9rem; }
 .cv-list { margin: var(--space-1) 0 var(--space-2); padding-inline-start: var(--space-3); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.wordmark { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--display-weight) 1.6rem/1.15 var(--display); color: var(--ink); text-decoration: none; }
+.wordmark { display: inline-flex; align-items: center; gap: var(--space-1); font: var(--display-weight) var(--wordmark-size)/1.15 var(--display); color: var(--ink); text-decoration: none; }
 .wordmark img { width: 3rem; height: auto; display: block; border: 1px solid var(--line); }
 nav { background: var(--band); border-top: 1px solid var(--line); }
 nav ul { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
