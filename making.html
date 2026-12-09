@@ -11,7 +11,8 @@
   <style>
     .reel-entry { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); align-items: start; gap: var(--space-2) var(--space-3); }
     .reel-player { background: var(--paper); border: 1px solid var(--line); }
-    .reel-player iframe { display: block; width: 100%; height: clamp(33rem, 160vw, 42rem); border: 0; }
+    .reel-player .instagram-media { box-sizing: border-box; width: 100% !important; min-width: 0 !important; margin: 0 !important; }
+    .reel-player blockquote { padding: var(--space-2); }
     .reel-summary { grid-column: 2; }
     @media (max-width: 44rem) {
       .reel-entry { grid-template-columns: minmax(0, 1fr); }
@@ -53,7 +54,9 @@
       <div>
         <article class="entry reel-entry" id="horse-girl-reel" aria-labelledby="horse-girl-reel-title">
           <div class="reel-player">
-            <iframe src="https://www.instagram.com/reel/DfkLdnQhM8-/embed/" title="Instagram reel: Why do the horse girls perform concerts?" loading="lazy" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfkLdnQhM8-/" data-instgrm-version="14">
+              <a href="https://www.instagram.com/reel/DfkLdnQhM8-/">Open the horse-girl reel on Instagram</a>
+            </blockquote>
           </div>
           <div class="prose reel-summary">
             <h3 id="horse-girl-reel-title">Why do the horse girls perform concerts?</h3>
@@ -64,7 +67,9 @@
         </article>
         <article class="entry reel-entry" id="politician-reel" aria-labelledby="politician-reel-title">
           <div class="reel-player">
-            <iframe src="https://www.instagram.com/reel/DgKzYj0BHqD/embed/" title="Instagram reel: When politicians get the boy band treatment" loading="lazy" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgKzYj0BHqD/" data-instgrm-version="14">
+              <a href="https://www.instagram.com/reel/DgKzYj0BHqD/">Open the politician reel on Instagram</a>
+            </blockquote>
           </div>
           <div class="prose reel-summary">
             <h3 id="politician-reel-title">When politicians get the boy band treatment</h3>
@@ -90,5 +95,6 @@
       <a href="#main">Back to main content ↑</a>
     </div>
   </footer>
+  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
